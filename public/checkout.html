@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Checkout - FreshMart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-row">
+<div class="brand">💳 Checkout</div>
+<div class="top-actions">
+<a href="index.html"><button class="top-btn">Back to Shop</button></a>
+<a href="cart.html"><button class="top-btn secondary">Cart</button></a>
+</div>
+</div>
+</header>
+
+<div class="page-wrap">
+<div class="checkout-grid">
+<div class="page-card">
+<h1 class="page-title">Delivery Details</h1>
+<form id="checkoutForm" class="form-grid">
+<input type="text" placeholder="Full Name" value="Karthik" required>
+<input type="text" placeholder="Phone Number" required>
+<input type="text" class="full" placeholder="House / Flat / Street" required>
+<input type="text" placeholder="City" required>
+<input type="text" placeholder="Pincode" required>
+<select required>
+<option value="">Select Payment Method</option>
+<option>Cash on Delivery</option>
+<option>UPI</option>
+<option>Credit / Debit Card</option>
+</select>
+<select required>
+<option value="">Delivery Slot</option>
+<option>10 mins delivery</option>
+<option>30 mins delivery</option>
+<option>1 hour delivery</option>
+</select>
+<textarea class="full" placeholder="Additional instructions"></textarea>
+<button class="big-btn green full" type="submit">Place Order</button>
+</form>
+</div>
+
+<div class="page-card">
+<div class="order-box">
+<h3>Order Summary</h3>
+<div id="checkoutItems"></div>
+<div class="order-total">
+<span>Total</span>
+<span id="checkoutTotal">₹0</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>FreshMart Grocery Delivery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-row">
+<div class="brand">🛒 FreshMart Grocery Delivery</div>
+<div class="top-actions">
+<input type="text" id="searchInput" class="search-box" placeholder="Search groceries">
+<a href="cart.html"><button class="top-btn secondary">Cart</button></a>
+<a href="checkout.html"><button class="top-btn">Checkout</button></a>
+<button class="top-btn gray" id="logoutBtn">Logout</button>
+</div>
+</div>
+</header>
+
+<div class="layout">
+<aside class="sidebar">
+<h3>Categories</h3>
+<div class="category-list" id="categoryList">
+<button class="category-btn active" data-category="All">All Items</button>
+<button class="category-btn" data-category="Fruits">Fruits</button>
+<button class="category-btn" data-category="Vegetables">Vegetables</button>
+<button class="category-btn" data-category="Dairy">Dairy</button>
+<button class="category-btn" data-category="Sweets">Sweets</button>
+<button class="category-btn" data-category="Packed">Packed</button>
+<button class="category-btn" data-category="Beverages">Beverages</button>
+<button class="category-btn" data-category="Snacks">Snacks</button>
+</div>
+</aside>
+
+<main>
+<div class="content-header">
+<h2>Browse Groceries</h2>
+<div class="summary-box">
+<div class="summary-card">Items: <span id="itemCount">0</span></div>
+<div class="summary-card">Cart: <span id="cartCount">0</span></div>
+</div>
+</div>
+<div class="products-grid" id="productsGrid"></div>
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
